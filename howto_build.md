@@ -22,7 +22,7 @@
     - from the target/ folder, upload the Ginj.jar file
     - from the releases/ folder, upload all files except the output.txt
     (Github will automatically add the source jar)
-    - if it is a pre-release (means that upgrade must not be proposed automatically), check the "This is a pre-release" box
+    - if it is a pre-release (means that upgrade must not be proposed automatically), select "Pre-release" as release label, otherwise, leave "Latest" selected
     - click "Publish release"
     
 Done !
